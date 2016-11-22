@@ -1,4 +1,5 @@
 * [Yaktor Website](http://www.yaktor.io)
 * [Yaktor Docs](http://docs.yaktor.io)
+* [Yaktor FAQs](http://docs.yaktor.io/reference/faq.html)
 * [Yaktor Issues](https://github.com/SciSpike/yaktor-issues/issues)
 * [Yaktor Docker Node.js Image](https://hub.docker.com/r/yaktor/node/)
