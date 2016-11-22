@@ -1,0 +1,1 @@
+Come hang with us on [Gitter](https://gitter.im/SciSpike/yaktor), [Slack](https://scispike.slack.com/messages/yaktor/), or [Facebook](https://www.facebook.com/yaktor1/), or tweet us [@yaktor1](https://twitter.com/yaktor1)!
